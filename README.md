@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2310</strong> of my coding journey</em>
+<em>🌙 Good Night! • Day <strong>2310</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **What was your win this week!?** | `weeklyretro` | [Read →](https://dev.to/devteam/what-was-your-win-this-week-h3d) |
-| ⚡ | **How I built my own OS** | `ai`, `linux`, `programming` | [Read →](https://dev.to/cloudwerx/how-i-built-my-own-os-942) |
-| 🚀 | **Writing Is Really Fun, But My Luck Had Other Plans 🐿** | `writing`, `discuss`, `cafe` | [Read →](https://dev.to/thethirdcup/writing-is-really-fun-but-my-luck-had-other-plans-493m) |
-| 💡 | **I Opened My Diary to Solve His Problem. He Didn't Expect What ...** | `discuss`, `writing`, `beginners` | [Read →](https://dev.to/thethirdcup/i-opened-my-diary-to-solve-his-problem-he-didnt-expect-what-he-saw-4ici) |
-| 🧠 | **Thinking on Constrained Deployments: Gemma E4B on 4GB 1650** | `gemma`, `llm`, `benchmark` | [Read →](https://dev.to/gde/thinking-on-constrained-deployments-gemma-e4b-on-4gb-1650-2cc6) |
-| 🌐 | **Zero Repeat Regressions: The Golden Metric & The Future of Age...** | `ai`, `programming`, `architecture` | [Read →](https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857) |
+| 🔥 | **I Opened My Diary to Solve His Problem. He Didn't Expect What ...** | `discuss`, `writing`, `beginners` | [Read →](https://dev.to/thethirdcup/i-opened-my-diary-to-solve-his-problem-he-didnt-expect-what-he-saw-4ici) |
+| ⚡ | **30 minutes, they said 😅** | `devlife`, `humor`, `community` | [Read →](https://dev.to/necoz/30-minutes-they-said-1h0h) |
+| 🚀 | **One Developer, Five Roles** | `discuss`, `webdev`, `career` | [Read →](https://dev.to/thethirdcup/one-developer-five-roles-43id) |
+| 💡 | **What If Every AI Model Was a Pokémon? I Built It.** | `ai`, `showdev`, `nextjs` | [Read →](https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl) |
+| 🧠 | **Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo** | `ai`, `showdev`, `buildinpublic` | [Read →](https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7) |
+| 🌐 | **How to Add Crash Reporting and Session Replay to a React Nativ...** | `reactnative`, `android`, `mobile` | [Read →](https://dev.to/studio1hq/how-to-add-crash-reporting-and-session-replay-to-a-react-native-app-bgh) |
 
 <blockquote>
-<p>💬 <em>"Java is to JavaScript what Car is to Carpet."</em> — <strong>Chris Heilmann</strong></p>
+<p>💬 <em>"The computer was born to solve problems that did not exist before."</em> — <strong>Bill Gates</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** More than 6,000 new computer viruses are created every month 🦠
 
-<p align="center"><sub>⏰ Last updated: November 28, 2026 • 02:08 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: November 28, 2026 • 10:51 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
