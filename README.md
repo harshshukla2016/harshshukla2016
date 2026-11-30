@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2312</strong> of my coding journey</em>
+<em>🌅 Good Morning! • Day <strong>2313</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **🍲 Welcome to the OSS Potluck Party! 🎉** | `opensource`, `discuss`, `watercooler` | [Read →](https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl) |
-| ⚡ | **🐾 DEV Pet Corner #8: Show Us Your Pets!** | `discuss`, `community`, `watercooler` | [Read →](https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0) |
-| 🚀 | **Everyone Can Code Now: 8 Tips for Becoming a Senior Developer ...** | `discuss`, `career`, `leadership` | [Read →](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8) |
-| 💡 | **A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and D...** | `webmcp`, `chrome`, `ai` | [Read →](https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e) |
-| 🧠 | **No model grades the model. Then who grades the gate?** | `ai`, `agents`, `testing` | [Read →](https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c) |
-| 🌐 | **A WebMCP Tool Is Registered but Failing: Debug the Contract in...** | `mcp`, `debugging`, `playwright` | [Read →](https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k) |
+| 🔥 | **Everyone Can Code Now: 8 Tips for Becoming a Senior Developer ...** | `discuss`, `career`, `leadership` | [Read →](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8) |
+| ⚡ | **🗓️ Monthly Dev Report: November 2026** | `discuss`, `community`, `devjournal` | [Read →](https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml) |
+| 🚀 | **A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and D...** | `webmcp`, `chrome`, `ai` | [Read →](https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e) |
+| 💡 | **The Third Cup: Still Unfinished Things** | `discuss`, `career`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia) |
+| 🧠 | **2026 Developer Advent Calendars.** | `coding`, `learning`, `programming` | [Read →](https://dev.to/jarvisscript/2026-developer-advent-calendars-djd) |
+| 🌐 | **Why I Switched from Linux Mint to Debian 13 🐧** | `linux`, `debian`, `opensource` | [Read →](https://dev.to/playfulprogramming/why-i-switched-from-linux-mint-to-debian-13-4lh0) |
 
 <blockquote>
-<p>💬 <em>"Programming is the art of telling another human being what one wants the computer to do."</em> — <strong>Donald Knuth</strong></p>
+<p>💬 <em>"Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."</em> — <strong>Antoine de Saint-Exupery</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first text message ever sent was 'Merry Christmas' in 1992 💬
 
-<p align="center"><sub>⏰ Last updated: November 30, 2026 • 02:53 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 01, 2026 • 03:27 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
