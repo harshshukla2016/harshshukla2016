@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌅 Good Morning! • Day <strong>2312</strong> of my coding journey</em>
+<em>☀️ Good Afternoon! • Day <strong>2312</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
 | 🔥 | **🍲 Welcome to the OSS Potluck Party! 🎉** | `opensource`, `discuss`, `watercooler` | [Read →](https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl) |
 | ⚡ | **🐾 DEV Pet Corner #8: Show Us Your Pets!** | `discuss`, `community`, `watercooler` | [Read →](https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0) |
-| 🚀 | **I built a 3D Formula-style racing game in the browser (with on...** | `webdev`, `javascript`, `gamedev` | [Read →](https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c) |
-| 💡 | **No model grades the model. Then who grades the gate?** | `ai`, `agents`, `testing` | [Read →](https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c) |
-| 🧠 | **A WebMCP Tool Is Registered but Failing: Debug the Contract in...** | `mcp`, `debugging`, `playwright` | [Read →](https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k) |
-| 🌐 | **C# 15 Unpacked: Collection Expressions Finally Take Arguments** | `microsoft`, `dotnet`, `csharp` | [Read →](https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm) |
+| 🚀 | **Everyone Can Code Now: 8 Tips for Becoming a Senior Developer ...** | `discuss`, `career`, `leadership` | [Read →](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8) |
+| 💡 | **A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and D...** | `webmcp`, `chrome`, `ai` | [Read →](https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e) |
+| 🧠 | **No model grades the model. Then who grades the gate?** | `ai`, `agents`, `testing` | [Read →](https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c) |
+| 🌐 | **A WebMCP Tool Is Registered but Failing: Debug the Contract in...** | `mcp`, `debugging`, `playwright` | [Read →](https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k) |
 
 <blockquote>
-<p>💬 <em>"In order to be irreplaceable, one must always be different."</em> — <strong>Coco Chanel</strong></p>
+<p>💬 <em>"Programming is the art of telling another human being what one wants the computer to do."</em> — <strong>Donald Knuth</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first text message ever sent was 'Merry Christmas' in 1992 💬
 
-<p align="center"><sub>⏰ Last updated: November 30, 2026 • 04:06 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: November 30, 2026 • 02:53 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
