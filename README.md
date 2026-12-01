@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌅 Good Morning! • Day <strong>2313</strong> of my coding journey</em>
+<em>☀️ Good Afternoon! • Day <strong>2313</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
 | 🔥 | **Everyone Can Code Now: 8 Tips for Becoming a Senior Developer ...** | `discuss`, `career`, `leadership` | [Read →](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8) |
 | ⚡ | **🗓️ Monthly Dev Report: November 2026** | `discuss`, `community`, `devjournal` | [Read →](https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml) |
-| 🚀 | **A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and D...** | `webmcp`, `chrome`, `ai` | [Read →](https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e) |
-| 💡 | **The Third Cup: Still Unfinished Things** | `discuss`, `career`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia) |
+| 🚀 | **The Third Cup: Still Unfinished Things** | `discuss`, `career`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia) |
+| 💡 | **Placeholder não é instrução: uma lição de UX no meu MVP** | `braziliandevs`, `ux`, `webdev` | [Read →](https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203) |
 | 🧠 | **2026 Developer Advent Calendars.** | `coding`, `learning`, `programming` | [Read →](https://dev.to/jarvisscript/2026-developer-advent-calendars-djd) |
-| 🌐 | **Why I Switched from Linux Mint to Debian 13 🐧** | `linux`, `debian`, `opensource` | [Read →](https://dev.to/playfulprogramming/why-i-switched-from-linux-mint-to-debian-13-4lh0) |
+| 🌐 | **What to do when users create multiple accounts to abuse your AI** | `ai`, `webdev`, `security` | [Read →](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2) |
 
 <blockquote>
-<p>💬 <em>"Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."</em> — <strong>Antoine de Saint-Exupery</strong></p>
+<p>💬 <em>"It's not a bug — it's an undocumented feature."</em> — <strong>Anonymous</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first text message ever sent was 'Merry Christmas' in 1992 💬
 
-<p align="center"><sub>⏰ Last updated: December 01, 2026 • 03:27 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 01, 2026 • 12:06 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
