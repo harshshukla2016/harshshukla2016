@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2314</strong> of my coding journey</em>
+<em>🌇 Good Evening! • Day <strong>2314</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **I didn't know what a "git forge" was until last month** | `ai`, `git` | [Read →](https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k) |
-| ⚡ | **One Unprotected AI Endpoint Can Drain Your Startup's API Budge...** | `ai`, `security`, `startup` | [Read →](https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj) |
-| 🚀 | **Trying My Hand at Writing WGSL Shaders** | `graphics`, `rust`, `bevy` | [Read →](https://dev.to/masamori/writing-wgsl-shaders-for-forest-ground-and-lake-water-in-bevy-254p) |
-| 💡 | **The Third Cup: Where Do I Go From Here?** | `career`, `discuss`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d) |
-| 🧠 | **Your Network Is Your Net Worth. Does It Actually Matter?** | `networking`, `career`, `startup` | [Read →](https://dev.to/startupcafe/your-network-is-your-net-worth-does-it-actually-matter-1lkn) |
-| 🌐 | **Tuesday music** | `music`, `necoz` | [Read →](https://dev.to/necoz/tuesday-music-2m4a) |
+| 🔥 | **One Unprotected AI Endpoint Can Drain Your Startup's API Budge...** | `ai`, `security`, `startup` | [Read →](https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj) |
+| ⚡ | **Approved, but Locked Outside My Own House 🐝🔑** | `wordpress`, `php`, `opensource` | [Read →](https://dev.to/necoz/approved-but-locked-outside-my-own-house-5b2m) |
+| 🚀 | **I Provisioned My Keycloak Infrastructure With Terraform. Here’...** | `keycloak`, `terraform`, `automation` | [Read →](https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa) |
+| 💡 | **Cloud SQL disaster recovery across regions: one approval, a fe...** | `googlecloud`, `postgres`, `devops` | [Read →](https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f) |
+| 🧠 | **How a Small Team Ships Four Products: Our AI-Assisted Workflow...** | `ai`, `volvox` | [Read →](https://dev.to/eleftheriabatsou/how-a-small-team-ships-four-products-our-ai-assisted-workflow-start-to-finish-5gmf) |
+| 🌐 | **Sealing My Own Experiment** | `devjournal`, `ai`, `machinelearning` | [Read →](https://dev.to/kenwalger/sealing-my-own-experiment-1674) |
 
 <blockquote>
-<p>💬 <em>"Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."</em> — <strong>Antoine de Saint-Exupery</strong></p>
+<p>💬 <em>"The best error message is the one that never shows up."</em> — <strong>Thomas Fuchs</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first computer programmer was Ada Lovelace, in the 1840s 👩‍💻
 
-<p align="center"><sub>⏰ Last updated: December 02, 2026 • 12:01 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 02, 2026 • 07:14 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
