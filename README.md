@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌙 Good Night! • Day <strong>2313</strong> of my coding journey</em>
+<em>☀️ Good Afternoon! • Day <strong>2314</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **What to do when users create multiple accounts to abuse your AI** | `ai`, `webdev`, `security` | [Read →](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2) |
-| ⚡ | **Placeholder não é instrução: uma lição de UX no meu MVP** | `braziliandevs`, `ux`, `webdev` | [Read →](https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203) |
-| 🚀 | **2026 Developer Advent Calendars.** | `coding`, `learning`, `programming` | [Read →](https://dev.to/jarvisscript/2026-developer-advent-calendars-djd) |
-| 💡 | **Tuesday music** | `music`, `necoz` | [Read →](https://dev.to/necoz/tuesday-music-2m4a) |
-| 🧠 | **What do you do when your side project stops being fun?** | `discuss`, `sideprojects`, `watercooler` | [Read →](https://dev.to/userxnom/what-do-you-do-when-your-side-project-stops-being-fun-1j19) |
-| 🌐 | **Trying My Hand at Writing WGSL Shaders** | `graphics`, `rust`, `bevy` | [Read →](https://dev.to/masamori/writing-wgsl-shaders-for-forest-ground-and-lake-water-in-bevy-254p) |
+| 🔥 | **I didn't know what a "git forge" was until last month** | `ai`, `git` | [Read →](https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k) |
+| ⚡ | **One Unprotected AI Endpoint Can Drain Your Startup's API Budge...** | `ai`, `security`, `startup` | [Read →](https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj) |
+| 🚀 | **Trying My Hand at Writing WGSL Shaders** | `graphics`, `rust`, `bevy` | [Read →](https://dev.to/masamori/writing-wgsl-shaders-for-forest-ground-and-lake-water-in-bevy-254p) |
+| 💡 | **The Third Cup: Where Do I Go From Here?** | `career`, `discuss`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d) |
+| 🧠 | **Your Network Is Your Net Worth. Does It Actually Matter?** | `networking`, `career`, `startup` | [Read →](https://dev.to/startupcafe/your-network-is-your-net-worth-does-it-actually-matter-1lkn) |
+| 🌐 | **Tuesday music** | `music`, `necoz` | [Read →](https://dev.to/necoz/tuesday-music-2m4a) |
 
 <blockquote>
-<p>💬 <em>"Debugging is twice as hard as writing the code in the first place."</em> — <strong>Brian Kernighan</strong></p>
+<p>💬 <em>"Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."</em> — <strong>Antoine de Saint-Exupery</strong></p>
 </blockquote>
 
-> **🧪 Did You Know?** The first text message ever sent was 'Merry Christmas' in 1992 💬
+> **🧪 Did You Know?** The first computer programmer was Ada Lovelace, in the 1840s 👩‍💻
 
-<p align="center"><sub>⏰ Last updated: December 01, 2026 • 10:28 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 02, 2026 • 12:01 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
