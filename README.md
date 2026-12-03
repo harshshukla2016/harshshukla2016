@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌅 Good Morning! • Day <strong>2315</strong> of my coding journey</em>
+<em>☀️ Good Afternoon! • Day <strong>2315</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
 | 🔥 | **is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!** | `typescript`, `opensource`, `webdev` | [Read →](https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f) |
-| ⚡ | **The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With ...** | `pytorch`, `tpu`, `machinelearning` | [Read →](https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj) |
-| 🚀 | **I Provisioned My Keycloak Infrastructure With Terraform. Here’...** | `keycloak`, `terraform`, `automation` | [Read →](https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa) |
-| 💡 | **On year endings and year beginnings with chaotic energy, for good** | `discuss`, `productivity` | [Read →](https://dev.to/missamarakay/on-year-endings-and-year-beginnings-with-chaotic-energy-for-good-gd4) |
-| 🧠 | **Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?** | `gemma`, `llm`, `agents` | [Read →](https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8) |
-| 🌐 | **Claude Code Sabotage: My engine ran 300x slower, every motion ...** | `ai`, `programming`, `vibecoding` | [Read →](https://dev.to/samchon/claude-code-sabotage-my-engine-ran-300x-slower-every-motion-ballooned-to-2000-lines-and-the-44an) |
+| ⚡ | **My read-only AI agent found 3 AWS root causes in seconds. Then...** | `ai`, `aws`, `devops` | [Read →](https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd) |
+| 🚀 | **Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?** | `gemma`, `llm`, `agents` | [Read →](https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8) |
+| 💡 | **Declarative WebMCP in React: Read the Form Before Updating State** | `mcp`, `react`, `typescript` | [Read →](https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn) |
+| 🧠 | **The Third Cup: A Place to Land** | `discuss`, `career`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec) |
+| 🌐 | **Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thin...** | `ai`, `beginners`, `codenewbie` | [Read →](https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d) |
 
 <blockquote>
-<p>💬 <em>"The best error message is the one that never shows up."</em> — <strong>Thomas Fuchs</strong></p>
+<p>💬 <em>"Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."</em> — <strong>Dan Salomon</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first computer mouse was made of wood 🖱️
 
-<p align="center"><sub>⏰ Last updated: December 03, 2026 • 03:50 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 03, 2026 • 04:28 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
