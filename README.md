@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2315</strong> of my coding journey</em>
+<em>🌙 Good Night! • Day <strong>2315</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!** | `typescript`, `opensource`, `webdev` | [Read →](https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f) |
-| ⚡ | **My read-only AI agent found 3 AWS root causes in seconds. Then...** | `ai`, `aws`, `devops` | [Read →](https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd) |
-| 🚀 | **Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?** | `gemma`, `llm`, `agents` | [Read →](https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8) |
-| 💡 | **Declarative WebMCP in React: Read the Form Before Updating State** | `mcp`, `react`, `typescript` | [Read →](https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn) |
-| 🧠 | **The Third Cup: A Place to Land** | `discuss`, `career`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec) |
-| 🌐 | **Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thin...** | `ai`, `beginners`, `codenewbie` | [Read →](https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d) |
+| 🔥 | **The Third Cup: A Place to Land** | `discuss`, `career`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec) |
+| ⚡ | **Take the DEV and MLH Developer Census for a chance to win a la...** | `discuss`, `data` | [Read →](https://blog.mlh.com/take-the-dev-and-mlh-developer-census-for-a-chance-to-win-a-laptop-53k0) |
+| 🚀 | **Your 400 Bookmarked Articles Are Not a Knowledge Base** | `productivity`, `learning`, `career` | [Read →](https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna) |
+| 💡 | **🛠️🐈 Catbot's Job Hunting Tool** | `ai`, `webdev`, `productivity` | [Read →](https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1) |
+| 🧠 | **How I Turned Gemini Neon Into a Full Video Production Pipeline** | `ai`, `googlecloud`, `gemini` | [Read →](https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85) |
+| 🌐 | **Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp...** | `gemma`, `vulkan`, `llm` | [Read →](https://dev.to/gde/gemma-4-e2b-on-a-laptops-integrated-radeon-gpu-with-llamacpp-vulkan-and-a-speculative-drafter-nif) |
 
 <blockquote>
-<p>💬 <em>"Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."</em> — <strong>Dan Salomon</strong></p>
+<p>💬 <em>"A good programmer is someone who always looks both ways before crossing a one-way street."</em> — <strong>Doug Linder</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first computer mouse was made of wood 🖱️
 
-<p align="center"><sub>⏰ Last updated: December 03, 2026 • 04:28 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 03, 2026 • 11:28 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
