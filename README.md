@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌅 Good Morning! • Day <strong>2316</strong> of my coding journey</em>
+<em>🌙 Good Night! • Day <strong>2316</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **The Third Cup: A Place to Land** | `discuss`, `career`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec) |
-| ⚡ | **How I Turned Gemini Neon Into a Full Video Production Pipeline** | `ai`, `googlecloud`, `gemini` | [Read →](https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85) |
-| 🚀 | **Your 400 Bookmarked Articles Are Not a Knowledge Base** | `productivity`, `learning`, `career` | [Read →](https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna) |
-| 💡 | **Do Better WebMCP Descriptions Improve Tool Selection? Build a ...** | `mcp`, `ai`, `testing` | [Read →](https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai) |
-| 🧠 | **How to Use Engineering Metrics Without Turning Them Into a Sco...** | `engineeringmanagement`, `leadership`, `management` | [Read →](https://dev.to/pixel-wraith/how-to-use-engineering-metrics-without-turning-them-into-a-scoreboard-5b2n) |
-| 🌐 | **Trading maintenance branches for build complexity** | `kotlin`, `product`, `build` | [Read →](https://dev.to/nfrankel/trading-maintenance-branches-for-build-complexity-3835) |
+| 🔥 | **What was your win this week?** | `weeklyretro` | [Read →](https://dev.to/devteam/what-was-your-win-this-week-2j2k) |
+| ⚡ | **I built a VS Code extension to replace paid AI coding agents b...** | `ai`, `opensource`, `productivity` | [Read →](https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d) |
+| 🚀 | **Has an AI Agent Ever Deleted Your Data? Tell Us What Happened** | `codenewbie`, `ai`, `beginners` | [Read →](https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a) |
+| 💡 | **☕ The Weekly Coffee #01 💟** | `discuss`, `weeklyretro`, `devto` | [Read →](https://dev.to/thethirdcup/the-weekly-coffee-01-2374) |
+| 🧠 | **Her AI Studio's year-end fundraiser is live, and we'd love you...** | `ai`, `womenintech`, `arduino` | [Read →](https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha) |
+| 🌐 | **What Becoming a Developer Taught Me** | `career`, `beginners`, `motivation` | [Read →](https://dev.to/startupcafe/what-becoming-a-developer-taught-me-46m7) |
 
 <blockquote>
-<p>💬 <em>"Fix the cause, not the symptom."</em> — <strong>Steve Maguire</strong></p>
+<p>💬 <em>"Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."</em> — <strong>Dan Salomon</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The QWERTY keyboard layout was designed to slow typists down ⌨️
 
-<p align="center"><sub>⏰ Last updated: December 04, 2026 • 07:11 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 04, 2026 • 11:12 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
