@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌙 Good Night! • Day <strong>2315</strong> of my coding journey</em>
+<em>🌅 Good Morning! • Day <strong>2316</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
 | 🔥 | **The Third Cup: A Place to Land** | `discuss`, `career`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec) |
-| ⚡ | **Take the DEV and MLH Developer Census for a chance to win a la...** | `discuss`, `data` | [Read →](https://blog.mlh.com/take-the-dev-and-mlh-developer-census-for-a-chance-to-win-a-laptop-53k0) |
+| ⚡ | **How I Turned Gemini Neon Into a Full Video Production Pipeline** | `ai`, `googlecloud`, `gemini` | [Read →](https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85) |
 | 🚀 | **Your 400 Bookmarked Articles Are Not a Knowledge Base** | `productivity`, `learning`, `career` | [Read →](https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna) |
-| 💡 | **🛠️🐈 Catbot's Job Hunting Tool** | `ai`, `webdev`, `productivity` | [Read →](https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1) |
-| 🧠 | **How I Turned Gemini Neon Into a Full Video Production Pipeline** | `ai`, `googlecloud`, `gemini` | [Read →](https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85) |
-| 🌐 | **Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp...** | `gemma`, `vulkan`, `llm` | [Read →](https://dev.to/gde/gemma-4-e2b-on-a-laptops-integrated-radeon-gpu-with-llamacpp-vulkan-and-a-speculative-drafter-nif) |
+| 💡 | **Do Better WebMCP Descriptions Improve Tool Selection? Build a ...** | `mcp`, `ai`, `testing` | [Read →](https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai) |
+| 🧠 | **How to Use Engineering Metrics Without Turning Them Into a Sco...** | `engineeringmanagement`, `leadership`, `management` | [Read →](https://dev.to/pixel-wraith/how-to-use-engineering-metrics-without-turning-them-into-a-scoreboard-5b2n) |
+| 🌐 | **Trading maintenance branches for build complexity** | `kotlin`, `product`, `build` | [Read →](https://dev.to/nfrankel/trading-maintenance-branches-for-build-complexity-3835) |
 
 <blockquote>
-<p>💬 <em>"A good programmer is someone who always looks both ways before crossing a one-way street."</em> — <strong>Doug Linder</strong></p>
+<p>💬 <em>"Fix the cause, not the symptom."</em> — <strong>Steve Maguire</strong></p>
 </blockquote>
 
-> **🧪 Did You Know?** The first computer mouse was made of wood 🖱️
+> **🧪 Did You Know?** The QWERTY keyboard layout was designed to slow typists down ⌨️
 
-<p align="center"><sub>⏰ Last updated: December 03, 2026 • 11:28 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 04, 2026 • 07:11 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
