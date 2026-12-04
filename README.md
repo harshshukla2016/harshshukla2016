@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌙 Good Night! • Day <strong>2316</strong> of my coding journey</em>
+<em>🌅 Good Morning! • Day <strong>2317</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
 | 🔥 | **What was your win this week?** | `weeklyretro` | [Read →](https://dev.to/devteam/what-was-your-win-this-week-2j2k) |
-| ⚡ | **I built a VS Code extension to replace paid AI coding agents b...** | `ai`, `opensource`, `productivity` | [Read →](https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d) |
-| 🚀 | **Has an AI Agent Ever Deleted Your Data? Tell Us What Happened** | `codenewbie`, `ai`, `beginners` | [Read →](https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a) |
-| 💡 | **☕ The Weekly Coffee #01 💟** | `discuss`, `weeklyretro`, `devto` | [Read →](https://dev.to/thethirdcup/the-weekly-coffee-01-2374) |
-| 🧠 | **Her AI Studio's year-end fundraiser is live, and we'd love you...** | `ai`, `womenintech`, `arduino` | [Read →](https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha) |
-| 🌐 | **What Becoming a Developer Taught Me** | `career`, `beginners`, `motivation` | [Read →](https://dev.to/startupcafe/what-becoming-a-developer-taught-me-46m7) |
+| ⚡ | **Her AI Studio's year-end fundraiser is live, and we'd love you...** | `ai`, `womenintech`, `arduino` | [Read →](https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha) |
+| 🚀 | **Congrats to November's MLH x DEV Writing Challenge Winner!** | `devchallenge`, `mlhacks`, `hackathon` | [Read →](https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e) |
+| 💡 | **Has an AI Agent Ever Deleted Your Data? Tell Us What Happened** | `codenewbie`, `ai`, `beginners` | [Read →](https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a) |
+| 🧠 | **I built a VS Code extension to replace paid AI coding agents b...** | `ai`, `opensource`, `productivity` | [Read →](https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d) |
+| 🌐 | **Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, Ope...** | `discuss`, `community`, `opportunities` | [Read →](https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e) |
 
 <blockquote>
-<p>💬 <em>"Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."</em> — <strong>Dan Salomon</strong></p>
+<p>💬 <em>"Talk is cheap. Show me the code."</em> — <strong>Linus Torvalds</strong></p>
 </blockquote>
 
-> **🧪 Did You Know?** The QWERTY keyboard layout was designed to slow typists down ⌨️
+> **🧪 Did You Know?** Python was named after Monty Python, not the snake 🐍
 
-<p align="center"><sub>⏰ Last updated: December 04, 2026 • 11:12 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 05, 2026 • 04:34 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
