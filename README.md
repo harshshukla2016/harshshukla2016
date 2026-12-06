@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2318</strong> of my coding journey</em>
+<em>🌙 Good Night! • Day <strong>2318</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **I Wanted to Build Something Using AI... So I Made a Ninja Game...** | `ai`, `buildinpublic`, `opensource` | [Read →](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn) |
-| ⚡ | **I Built a Programming Language with Inline Assembly in 5 Hours...** | `c`, `opensource`, `buildinpublic` | [Read →](https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8) |
+| 🔥 | **DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️** | `discuss`, `community`, `showdev` | [Read →](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) |
+| ⚡ | **Necoz Has 53 Cats and Still No House!! 🐈💥** | `necoz`, `opensource`, `community` | [Read →](https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b) |
 | 🚀 | **The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Prob...** | `watercooler`, `discuss`, `learning` | [Read →](https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg) |
-| 💡 | **Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy...** | `javascript`, `threejs`, `webdev` | [Read →](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c) |
-| 🧠 | **Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N *...** | `ai`, `programming`, `architecture` | [Read →](https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4) |
-| 🌐 | **Keep Concurrent AI Requests Separate in NestJS with AsyncLocal...** | `nestjs`, `node`, `ai` | [Read →](https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj) |
+| 💡 | **Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N *...** | `ai`, `programming`, `architecture` | [Read →](https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4) |
+| 🧠 | **I swapped nginx for Caddy and lost my access log without noticing** | `nginx`, `caddy`, `devops` | [Read →](https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94) |
+| 🌐 | **Illusionist reveal their cards! The mysterry of the 3 words CV!** | `discuss`, `programming`, `beginners` | [Read →](https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0) |
 
 <blockquote>
-<p>💬 <em>"Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."</em> — <strong>Dan Salomon</strong></p>
+<p>💬 <em>"Code is like humor. When you have to explain it, it's bad."</em> — <strong>Cory House</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first computer programmer was Ada Lovelace, in the 1840s 👩‍💻
 
-<p align="center"><sub>⏰ Last updated: December 06, 2026 • 01:59 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 06, 2026 • 11:08 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
