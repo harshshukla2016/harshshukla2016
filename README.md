@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌅 Good Morning! • Day <strong>2318</strong> of my coding journey</em>
+<em>☀️ Good Afternoon! • Day <strong>2318</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **I Built a Programming Language with Inline Assembly in 5 Hours...** | `c`, `opensource`, `buildinpublic` | [Read →](https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8) |
-| ⚡ | **I Wanted to Build Something Using AI... So I Made a Ninja Game...** | `ai`, `buildinpublic`, `opensource` | [Read →](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn) |
-| 🚀 | **Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy...** | `javascript`, `threejs`, `webdev` | [Read →](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c) |
-| 💡 | **Keep Concurrent AI Requests Separate in NestJS with AsyncLocal...** | `nestjs`, `node`, `ai` | [Read →](https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj) |
-| 🧠 | **C# 15 Unpacked: Extension Indexers, or How to Teach Old Types ...** | `microsoft`, `dotnet`, `csharp` | [Read →](https://dev.to/georgekobaidze/c-15-unpacked-extension-indexers-or-how-to-teach-old-types-new-tricks-2epa) |
-| 🌐 | **Day 100: An Alarm With No Subscriber and App Gateway Built in ...** | `devops`, `terraform`, `azure` | [Read →](https://dev.to/ndcodes/day-100-an-alarm-with-no-subscriber-and-app-gateway-built-in-seconds-4g6i) |
+| 🔥 | **I Wanted to Build Something Using AI... So I Made a Ninja Game...** | `ai`, `buildinpublic`, `opensource` | [Read →](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn) |
+| ⚡ | **I Built a Programming Language with Inline Assembly in 5 Hours...** | `c`, `opensource`, `buildinpublic` | [Read →](https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8) |
+| 🚀 | **The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Prob...** | `watercooler`, `discuss`, `learning` | [Read →](https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg) |
+| 💡 | **Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy...** | `javascript`, `threejs`, `webdev` | [Read →](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c) |
+| 🧠 | **Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N *...** | `ai`, `programming`, `architecture` | [Read →](https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4) |
+| 🌐 | **Keep Concurrent AI Requests Separate in NestJS with AsyncLocal...** | `nestjs`, `node`, `ai` | [Read →](https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj) |
 
 <blockquote>
-<p>💬 <em>"Talk is cheap. Show me the code."</em> — <strong>Linus Torvalds</strong></p>
+<p>💬 <em>"Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."</em> — <strong>Dan Salomon</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first computer programmer was Ada Lovelace, in the 1840s 👩‍💻
 
-<p align="center"><sub>⏰ Last updated: December 06, 2026 • 04:09 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 06, 2026 • 01:59 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
