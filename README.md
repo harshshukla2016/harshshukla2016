@@ -60,16 +60,16 @@
 | ⚡ | **The latent heat of developer tools** | `devtools`, `devrel`, `productivity` | [Read →](https://blog.mlh.com/the-latent-heat-of-developer-tools-529b) |
 | 🚀 | **I built a Necoz-inspired website to see who doesn't follow you...** | `opensource`, `github`, `showdev` | [Read →](https://dev.to/necoz/i-built-a-necoz-inspired-website-to-see-who-doesnt-follow-you-back-on-github-570g) |
 | 💡 | **The Startup Café, Part 3: 17 More Chairs at the Table ☕** | `welcome`, `discuss`, `community` | [Read →](https://dev.to/startupcafe/the-startup-cafe-part-3-17-more-chairs-at-the-table-3fp2) |
-| 🧠 | **I Just Wanted to Experiment With AI... But Somehow Ended Up Re...** | `ai`, `buildinpublic`, `opensource` | [Read →](https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3) |
-| 🌐 | **Testing bug reports that never touched a SQLite database** | `sqlite`, `ai`, `testing` | [Read →](https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak) |
+| 🧠 | **Reuse, Recreate, or Clone? Give Each Browser AI Task the Right...** | `ai`, `webdev`, `typescript` | [Read →](https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k) |
+| 🌐 | **I Just Wanted to Experiment With AI... But Somehow Ended Up Re...** | `ai`, `buildinpublic`, `opensource` | [Read →](https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3) |
 
 <blockquote>
-<p>💬 <em>"First, solve the problem. Then, write the code."</em> — <strong>John Johnson</strong></p>
+<p>💬 <em>"Talk is cheap. Show me the code."</em> — <strong>Linus Torvalds</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The world's first webcam watched a coffee pot at Cambridge University ☕
 
-<p align="center"><sub>⏰ Last updated: December 08, 2026 • 03:58 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 08, 2026 • 10:24 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
