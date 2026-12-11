@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2323</strong> of my coding journey</em>
+<em>🌙 Good Night! • Day <strong>2323</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **You don't have to want to be a developer to build something an...** | `vibecoding`, `ai`, `discuss` | [Read →](https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac) |
-| ⚡ | **The 36 Stratagems: Beyond the Final Page** | `discuss`, `programming`, `ai` | [Read →](https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0) |
-| 🚀 | **You're a real Technical Writer only if...** | `technicalwriting`, `discuss`, `watercooler` | [Read →](https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k) |
-| 💡 | **Congrats to the Presage SmartSpectra SDK Challenge Winners!** | `presagechallenge`, `devchallenge`, `ai` | [Read →](https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b) |
-| 🧠 | **More Tests, Less Confidence: Unit Testing in the AI Age** | `ai`, `testing`, `programming` | [Read →](https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp) |
-| 🌐 | **Which Three Cypress Tests Would You Keep for Checkout?** | `cypress`, `testing`, `webdev` | [Read →](https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m) |
+| 🔥 | **TypeScript Is Not Your Friend: The Illusion of Safety** | `typescript`, `javascript`, `webdev` | [Read →](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58) |
+| ⚡ | **Congrats to the Presage SmartSpectra SDK Challenge Winners!** | `presagechallenge`, `devchallenge`, `ai` | [Read →](https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b) |
+| 🚀 | **Developer tool discovery is happening inside the agent** | `devrel`, `ai`, `marketing` | [Read →](https://blog.mlh.com/developer-tool-discovery-is-happening-inside-the-agent-1p73) |
+| 💡 | **Losing a Hackathon Is Cheap: Study the Winners** | `hackathon`, `ai`, `devjournal` | [Read →](https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig) |
+| 🧠 | **What was your win this week??** | `weeklyretro` | [Read →](https://dev.to/devteam/what-was-your-win-this-week-l95) |
+| 🌐 | **What if a zombie apocalypse started? (a 13-year-old's guide)** | `jokes`, `showdev`, `security` | [Read →](https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i) |
 
 <blockquote>
-<p>💬 <em>"The computer was born to solve problems that did not exist before."</em> — <strong>Bill Gates</strong></p>
+<p>💬 <em>"Debugging is twice as hard as writing the code in the first place."</em> — <strong>Brian Kernighan</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** Google's first tweet was in binary: 'I'm feeling lucky' 🔍
 
-<p align="center"><sub>⏰ Last updated: December 11, 2026 • 01:28 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 11, 2026 • 09:31 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
