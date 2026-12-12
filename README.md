@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌙 Good Night! • Day <strong>2323</strong> of my coding journey</em>
+<em>🌅 Good Morning! • Day <strong>2324</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
 | 🔥 | **TypeScript Is Not Your Friend: The Illusion of Safety** | `typescript`, `javascript`, `webdev` | [Read →](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58) |
-| ⚡ | **Congrats to the Presage SmartSpectra SDK Challenge Winners!** | `presagechallenge`, `devchallenge`, `ai` | [Read →](https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b) |
-| 🚀 | **Developer tool discovery is happening inside the agent** | `devrel`, `ai`, `marketing` | [Read →](https://blog.mlh.com/developer-tool-discovery-is-happening-inside-the-agent-1p73) |
-| 💡 | **Losing a Hackathon Is Cheap: Study the Winners** | `hackathon`, `ai`, `devjournal` | [Read →](https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig) |
-| 🧠 | **What was your win this week??** | `weeklyretro` | [Read →](https://dev.to/devteam/what-was-your-win-this-week-l95) |
-| 🌐 | **What if a zombie apocalypse started? (a 13-year-old's guide)** | `jokes`, `showdev`, `security` | [Read →](https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i) |
+| ⚡ | **Losing a Hackathon Is Cheap: Study the Winners** | `hackathon`, `ai`, `devjournal` | [Read →](https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig) |
+| 🚀 | **What if a zombie apocalypse started? (a 13-year-old's guide)** | `jokes`, `showdev`, `security` | [Read →](https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i) |
+| 💡 | **Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile** | `gemma`, `intel`, `vulkan` | [Read →](https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2) |
+| 🧠 | **100% Green Tests, 0% Ready for Real Code** | `opensource`, `testing`, `showdev` | [Read →](https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb) |
+| 🌐 | **Switching a Node script to ES modules cost more than I expected** | `node`, `javascript`, `devops` | [Read →](https://dev.to/alexgeorgiev17/switching-a-node-script-to-es-modules-cost-more-than-i-expected-358c) |
 
 <blockquote>
-<p>💬 <em>"Debugging is twice as hard as writing the code in the first place."</em> — <strong>Brian Kernighan</strong></p>
+<p>💬 <em>"AI is the new electricity."</em> — <strong>Andrew Ng</strong></p>
 </blockquote>
 
-> **🧪 Did You Know?** Google's first tweet was in binary: 'I'm feeling lucky' 🔍
+> **🧪 Did You Know?** Stack Overflow is visited by 50 million developers every month 📚
 
-<p align="center"><sub>⏰ Last updated: December 11, 2026 • 09:31 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 12, 2026 • 07:38 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
