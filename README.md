@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌅 Good Morning! • Day <strong>2324</strong> of my coding journey</em>
+<em>☀️ Good Afternoon! • Day <strong>2324</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **TypeScript Is Not Your Friend: The Illusion of Safety** | `typescript`, `javascript`, `webdev` | [Read →](https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58) |
-| ⚡ | **Losing a Hackathon Is Cheap: Study the Winners** | `hackathon`, `ai`, `devjournal` | [Read →](https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig) |
-| 🚀 | **What if a zombie apocalypse started? (a 13-year-old's guide)** | `jokes`, `showdev`, `security` | [Read →](https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i) |
-| 💡 | **Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile** | `gemma`, `intel`, `vulkan` | [Read →](https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2) |
-| 🧠 | **100% Green Tests, 0% Ready for Real Code** | `opensource`, `testing`, `showdev` | [Read →](https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb) |
-| 🌐 | **Switching a Node script to ES modules cost more than I expected** | `node`, `javascript`, `devops` | [Read →](https://dev.to/alexgeorgiev17/switching-a-node-script-to-es-modules-cost-more-than-i-expected-358c) |
+| 🔥 | **Losing a Hackathon Is Cheap: Study the Winners** | `hackathon`, `ai`, `devjournal` | [Read →](https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig) |
+| ⚡ | **What if a zombie apocalypse started? (a 13-year-old's guide)** | `jokes`, `showdev`, `security` | [Read →](https://dev.to/akhourianmolkumar/what-if-a-zombie-apocalypse-started-a-13-year-olds-guide-305i) |
+| 🚀 | **Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile** | `gemma`, `intel`, `vulkan` | [Read →](https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2) |
+| 💡 | **Littlewick: the pixel town that lives behind my windows** | `linux`, `javascript`, `shaders` | [Read →](https://dev.to/cloudwerx/littlewick-the-pixel-town-that-lives-behind-my-windows-1gpp) |
+| 🧠 | **The Café's Happy Hour Happened Twice. Then It Didn't Happen at...** | `javascript`, `webdev`, `testing` | [Read →](https://dev.to/thethirdcup/the-cafes-happy-hour-happened-twice-then-it-didnt-happen-at-all-4d12) |
+| 🌐 | **The Research Colony: Pheromones, Genomes, and Negative Memory** | `ai`, `python`, `testing` | [Read →](https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j) |
 
 <blockquote>
-<p>💬 <em>"AI is the new electricity."</em> — <strong>Andrew Ng</strong></p>
+<p>💬 <em>"Fix the cause, not the symptom."</em> — <strong>Steve Maguire</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** Stack Overflow is visited by 50 million developers every month 📚
 
-<p align="center"><sub>⏰ Last updated: December 12, 2026 • 07:38 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 12, 2026 • 01:36 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
