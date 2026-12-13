@@ -57,11 +57,11 @@
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
 | 🔥 | **My two DEV badges won’t stop fighting 🥺 Which one is YOUR favo...** | `discuss`, `beginners`, `python` | [Read →](https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k) |
-| ⚡ | **When Life Happens and the Creativity Stops** | `devjournal`, `mentalhealth`, `motivation` | [Read →](https://dev.to/sizzlebop/when-life-happens-and-the-creativity-stops-1k7) |
+| ⚡ | **NeurIPS 2026: 10 Papers Worth Your Time (and What the Conferen...** | `ai`, `machinelearning`, `deeplearning` | [Read →](https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk) |
 | 🚀 | **I made Claude play chess against Claude and one of them trappe...** | `discuss`, `claude`, `agents` | [Read →](https://dev.to/hanzla/i-made-claude-play-chess-against-claude-and-one-of-them-trapped-its-own-king-c5k) |
-| 💡 | **I Built a Neuroplastic AI from Scratch in Pure Python (No PyTo...** | `machinelearning`, `python`, `buildinpublic` | [Read →](https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26) |
-| 🧠 | **Python without the GIL on a 10-core laptop** | `python`, `performance`, `programming` | [Read →](https://dev.to/remdore/python-without-the-gil-on-a-10-core-laptop-m4p) |
-| 🌐 | **Temporal Nexus: Durable Calls Across Namespaces Without a Shar...** | `go`, `architecture`, `distributedsystems` | [Read →](https://dev.to/andriiboyko/temporal-nexus-durable-calls-across-namespaces-without-a-shared-database-i54) |
+| 💡 | **The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU** | `gemma`, `adk`, `llamacpp` | [Read →](https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o) |
+| 🧠 | **I Built a Neuroplastic AI from Scratch in Pure Python (No PyTo...** | `machinelearning`, `python`, `buildinpublic` | [Read →](https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26) |
+| 🌐 | **I built a tool that reads Arabic freelance contracts, and the ...** | `ai`, `machinelearning`, `nlp` | [Read →](https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of) |
 
 <blockquote>
 <p>💬 <em>"Programming is the art of telling another human being what one wants the computer to do."</em> — <strong>Donald Knuth</strong></p>
@@ -69,7 +69,7 @@
 
 > **🧪 Did You Know?** Over 3.5 billion Google searches are made every day 🔎
 
-<p align="center"><sub>⏰ Last updated: December 13, 2026 • 06:21 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 13, 2026 • 11:48 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
