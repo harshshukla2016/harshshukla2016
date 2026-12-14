@@ -59,9 +59,9 @@
 | 🔥 | **OSS Potluck Party Winner Is... 🏆🐈** | `necoz`, `opensource`, `community` | [Read →](https://dev.to/necoz/oss-potluck-party-winner-is-2i91) |
 | ⚡ | **🐾 DEV Pet Corner #10: Show Us Your Pets!** | `discuss`, `community`, `watercooler` | [Read →](https://dev.to/hemapriya_kanagala/dev-pet-corner-10-show-us-your-pets-2l1g) |
 | 🚀 | **The Keynote Had Me at Hello** | `ai`, `google`, `agents` | [Read →](https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk) |
-| 💡 | **NeurIPS 2026: 10 Papers Worth Your Time (and What the Conferen...** | `ai`, `machinelearning`, `deeplearning` | [Read →](https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk) |
-| 🧠 | **Our Product Hunt Demo Took Blender, Claude, Four Laptops and a...** | `blender`, `ai`, `devops` | [Read →](https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30) |
-| 🌐 | **Are We There Yet? A Pizza Tracker for My Builds.** | `claude`, `openai`, `buildinpublic` | [Read →](https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj) |
+| 💡 | **Our Product Hunt Demo Took Blender, Claude, Four Laptops and a...** | `blender`, `ai`, `devops` | [Read →](https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30) |
+| 🧠 | **Are We There Yet? A Pizza Tracker for My Builds.** | `claude`, `openai`, `buildinpublic` | [Read →](https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj) |
+| 🌐 | **Keeping health check noise out of a Caddy access log** | `caddy`, `devops`, `networking` | [Read →](https://dev.to/alexgeorgiev17/keeping-health-check-noise-out-of-a-caddy-access-log-3hp0) |
 
 <blockquote>
 <p>💬 <em>"Programming isn't about what you know; it's about what you can figure out."</em> — <strong>Chris Pine</strong></p>
@@ -69,7 +69,7 @@
 
 > **🧪 Did You Know?** The first text message ever sent was 'Merry Christmas' in 1992 💬
 
-<p align="center"><sub>⏰ Last updated: December 14, 2026 • 06:00 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 14, 2026 • 11:45 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
