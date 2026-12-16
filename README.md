@@ -58,10 +58,10 @@
 |:---:|---|---|:---:|
 | 🔥 | **The Third Cup Has a New Door: Now on GitHub ☕** | `discuss`, `programming`, `community` | [Read →](https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he) |
 | ⚡ | **What Happens When 1,000 People Show Up?** | `codenewbie`, `webperf`, `podcast` | [Read →](https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m) |
-| 🚀 | **I Hit 10,000 Followers and 50,000 Reads! 🎉** | `community`, `motivation`, `beginners` | [Read →](https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0) |
-| 💡 | **Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)** | `ai`, `mcp`, `agents` | [Read →](https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2) |
-| 🧠 | **is-kit Joins Standard Schema!!! 🎉🐈🚪** | `typescript`, `opensource`, `webdev` | [Read →](https://dev.to/necoz/is-kit-joins-standard-schema-5o4) |
-| 🌐 | **Co-Researching Chemo Neuropathy for My Family with Gemini and ...** | `ai`, `gemini`, `antigravity` | [Read →](https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6) |
+| 🚀 | **Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)** | `ai`, `mcp`, `agents` | [Read →](https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2) |
+| 💡 | **I Hit 10,000 Followers and 50,000 Reads! 🎉** | `community`, `motivation`, `beginners` | [Read →](https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0) |
+| 🧠 | **Exploring Decision Models, Part 2: Testing Gemini Decision 2** | `ai`, `googlecloud`, `gemini` | [Read →](https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47) |
+| 🌐 | **is-kit Joins Standard Schema!!! 🎉🐈🚪** | `typescript`, `opensource`, `webdev` | [Read →](https://dev.to/necoz/is-kit-joins-standard-schema-5o4) |
 
 <blockquote>
 <p>💬 <em>"The best error message is the one that never shows up."</em> — <strong>Thomas Fuchs</strong></p>
@@ -69,7 +69,7 @@
 
 > **🧪 Did You Know?** The world's first webcam watched a coffee pot at Cambridge University ☕
 
-<p align="center"><sub>⏰ Last updated: December 17, 2026 • 12:46 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 17, 2026 • 04:28 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
