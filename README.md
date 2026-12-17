@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2329</strong> of my coding journey</em>
+<em>🌙 Good Night! • Day <strong>2329</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **What Happens When 1,000 People Show Up?** | `codenewbie`, `webperf`, `podcast` | [Read →](https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m) |
-| ⚡ | **I Hit 10,000 Followers and 50,000 Reads! 🎉** | `community`, `motivation`, `beginners` | [Read →](https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0) |
-| 🚀 | **Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)** | `ai`, `mcp`, `agents` | [Read →](https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2) |
-| 💡 | **is-kit Joins Standard Schema!!! 🎉🐈🚪** | `typescript`, `opensource`, `webdev` | [Read →](https://dev.to/necoz/is-kit-joins-standard-schema-5o4) |
-| 🧠 | **I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts...** | `webdev`, `threejs`, `python` | [Read →](https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49) |
-| 🌐 | **The Third Cup: Less Is More** | `discuss`, `ai`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-less-is-more-2005) |
+| 🔥 | **The Third Cup: Less Is More** | `discuss`, `ai`, `programming` | [Read →](https://dev.to/thethirdcup/the-third-cup-less-is-more-2005) |
+| ⚡ | **I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts...** | `webdev`, `threejs`, `python` | [Read →](https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49) |
+| 🚀 | **Understanding Debt: Are We Shipping Faster Than We Understand?** | `ai`, `softwareengineering`, `webdev` | [Read →](https://dev.to/dhaval_agrvat_6e65394a83/understanding-debt-are-we-shipping-faster-than-we-understand-4p3h) |
+| 💡 | **How to Make ANY Free Chatbot Work With Your Multi-File Codebase** | `ai`, `productivity`, `programming` | [Read →](https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n) |
+| 🧠 | **Debugging the On-Call Agent: How Sentry Agent Tracing Caught a...** | `devchallenge`, `sentrychallenge`, `ai` | [Read →](https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7) |
+| 🌐 | **Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper An...** | `gemini`, `adk`, `ai` | [Read →](https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j) |
 
 <blockquote>
-<p>💬 <em>"Walking on water and developing software from a specification are easy if both are frozen."</em> — <strong>Edward V. Berard</strong></p>
+<p>💬 <em>"Fix the cause, not the symptom."</em> — <strong>Steve Maguire</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The world's first webcam watched a coffee pot at Cambridge University ☕
 
-<p align="center"><sub>⏰ Last updated: December 17, 2026 • 12:20 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 17, 2026 • 09:06 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
