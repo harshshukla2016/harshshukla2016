@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌇 Good Evening! • Day <strong>2331</strong> of my coding journey</em>
+<em>🌅 Good Morning! • Day <strong>2332</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shop...** | `discuss`, `community`, `opportunities` | [Read →](https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7) |
-| ⚡ | **AI Agent Guardrails: The Café's New Barista Did Exactly What I...** | `ai`, `security`, `testing` | [Read →](https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430) |
-| 🚀 | **Postgres Is Healthy. Can My Agent Use Its Database Yet?** | `testing`, `docker`, `postgres` | [Read →](https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133) |
-| 💡 | **CPM - A Cargo Like Build Tool For C** | `showdev`, `rust`, `c` | [Read →](https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml) |
-| 🧠 | **Billy Debug: a game born from a typo** | `gamedev`, `javascript`, `opensource` | [Read →](https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc) |
-| 🌐 | **Beyond the Code: Revisiting Problem-Solving Fundamentals in th...** | `devjournal`, `beginners`, `learning` | [Read →](https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9) |
+| 🔥 | **CPM - A Cargo Like Build Tool For C** | `showdev`, `rust`, `c` | [Read →](https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml) |
+| ⚡ | **Billy Debug: a game born from a typo** | `gamedev`, `javascript`, `opensource` | [Read →](https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc) |
+| 🚀 | **Beyond the Code: Revisiting Problem-Solving Fundamentals in th...** | `devjournal`, `beginners`, `learning` | [Read →](https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9) |
+| 💡 | **Leaving a "Good Enough" Job Is Weirdly Harder Than Leaving a B...** | `discuss`, `career`, `careerdevelopment` | [Read →](https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg) |
+| 🧠 | **QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned Fro...** | `gemma`, `llm`, `finetuning` | [Read →](https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1) |
+| 🌐 | **Can you prove why your AI declined a customer?** | `discuss`, `ai`, `programming` | [Read →](https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00) |
 
 <blockquote>
-<p>💬 <em>"A good programmer is someone who always looks both ways before crossing a one-way street."</em> — <strong>Doug Linder</strong></p>
+<p>💬 <em>"Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."</em> — <strong>Dan Salomon</strong></p>
 </blockquote>
 
-> **🧪 Did You Know?** The first computer bug was an actual moth found in a Harvard Mark II computer in 1947 🪲
+> **🧪 Did You Know?** The first computer mouse was made of wood 🖱️
 
-<p align="center"><sub>⏰ Last updated: December 19, 2026 • 08:21 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 20, 2026 • 01:10 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
