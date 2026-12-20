@@ -57,19 +57,19 @@
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
 | 🔥 | **CPM - A Cargo Like Build Tool For C** | `showdev`, `rust`, `c` | [Read →](https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml) |
-| ⚡ | **Billy Debug: a game born from a typo** | `gamedev`, `javascript`, `opensource` | [Read →](https://dev.to/necoz/billy-debug-a-game-born-from-a-typo-1dpc) |
-| 🚀 | **Beyond the Code: Revisiting Problem-Solving Fundamentals in th...** | `devjournal`, `beginners`, `learning` | [Read →](https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9) |
+| ⚡ | **To Ship or Not to Ship... Not Quite** | `ai`, `showdev`, `buildinpublic` | [Read →](https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34) |
+| 🚀 | **Can you prove why your AI declined a customer?** | `discuss`, `ai`, `programming` | [Read →](https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00) |
 | 💡 | **Leaving a "Good Enough" Job Is Weirdly Harder Than Leaving a B...** | `discuss`, `career`, `careerdevelopment` | [Read →](https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg) |
 | 🧠 | **QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned Fro...** | `gemma`, `llm`, `finetuning` | [Read →](https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1) |
-| 🌐 | **Can you prove why your AI declined a customer?** | `discuss`, `ai`, `programming` | [Read →](https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00) |
+| 🌐 | **Offline SMS Buddy: Explaining Confusing SMS to Older Users, 10...** | `devchallenge`, `sentrychallenge`, `opensource` | [Read →](https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej) |
 
 <blockquote>
-<p>💬 <em>"Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."</em> — <strong>Dan Salomon</strong></p>
+<p>💬 <em>"Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."</em> — <strong>Antoine de Saint-Exupery</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first computer mouse was made of wood 🖱️
 
-<p align="center"><sub>⏰ Last updated: December 20, 2026 • 01:10 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 20, 2026 • 11:22 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
