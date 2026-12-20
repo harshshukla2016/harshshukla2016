@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>🌅 Good Morning! • Day <strong>2332</strong> of my coding journey</em>
+<em>🌇 Good Evening! • Day <strong>2332</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **CPM - A Cargo Like Build Tool For C** | `showdev`, `rust`, `c` | [Read →](https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml) |
-| ⚡ | **To Ship or Not to Ship... Not Quite** | `ai`, `showdev`, `buildinpublic` | [Read →](https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34) |
-| 🚀 | **Can you prove why your AI declined a customer?** | `discuss`, `ai`, `programming` | [Read →](https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00) |
-| 💡 | **Leaving a "Good Enough" Job Is Weirdly Harder Than Leaving a B...** | `discuss`, `career`, `careerdevelopment` | [Read →](https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg) |
-| 🧠 | **QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned Fro...** | `gemma`, `llm`, `finetuning` | [Read →](https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1) |
-| 🌐 | **Offline SMS Buddy: Explaining Confusing SMS to Older Users, 10...** | `devchallenge`, `sentrychallenge`, `opensource` | [Read →](https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej) |
+| 🔥 | **Can you prove why your AI declined a customer?** | `discuss`, `ai`, `programming` | [Read →](https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00) |
+| ⚡ | **I Built An Immutable Hashmap That Outperforms Python 3.15 Nati...** | `python`, `javascript`, `rust` | [Read →](https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m) |
+| 🚀 | **To Ship or Not to Ship... Not Quite** | `ai`, `showdev`, `buildinpublic` | [Read →](https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34) |
+| 💡 | **Welcome to Our New Necoz Secret Home!! 🏠🐈🎉** | `necoz`, `opensource`, `community` | [Read →](https://dev.to/necoz/welcome-to-our-new-necoz-secret-home-52f1) |
+| 🧠 | **Offline SMS Buddy: Explaining Confusing SMS to Older Users, 10...** | `devchallenge`, `sentrychallenge`, `opensource` | [Read →](https://dev.to/abhisekroy169/offline-sms-buddy-explaining-confusing-sms-to-older-users-100-on-device-15ej) |
+| 🌐 | **I got tired of my AI chatbot either knowing too much or too li...** | `ai`, `productivity`, `programming` | [Read →](https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf) |
 
 <blockquote>
-<p>💬 <em>"Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."</em> — <strong>Antoine de Saint-Exupery</strong></p>
+<p>💬 <em>"A good programmer is someone who always looks both ways before crossing a one-way street."</em> — <strong>Doug Linder</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first computer mouse was made of wood 🖱️
 
-<p align="center"><sub>⏰ Last updated: December 20, 2026 • 11:22 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 20, 2026 • 08:32 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
