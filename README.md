@@ -56,12 +56,12 @@
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **music monday** | `music`, `necoz` | [Read →](https://dev.to/star123/music-monday-7be) |
+| 🔥 | **I'm going on parental leave** | `devjournal`, `news`, `watercooler` | [Read →](https://dev.to/ben/im-going-on-parental-leave-41kg) |
 | ⚡ | **12,000 Reactions to Deleting It: What Went Wrong With Anthropi...** | `ai`, `webdev`, `programming` | [Read →](https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h) |
-| 🚀 | **The Third Cup: My Build Passed, My First Video Didn't** | `ai`, `programming`, `beginners` | [Read →](https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc) |
-| 💡 | **One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Fast...** | `gemma`, `vulkan`, `llm` | [Read →](https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7) |
-| 🧠 | **My phone felt the microwave running. My agent read the numbers...** | `devchallenge`, `sentrychallenge`, `ai` | [Read →](https://dev.to/kakeroth/my-phone-felt-the-microwave-running-my-agent-read-the-numbers-and-said-it-didnt-know-4a1c) |
-| 🌐 | **How many more records a memory-tight Ruby container can hold now** | `ruby`, `performance`, `docker` | [Read →](https://dev.to/alexgeorgiev17/how-many-more-records-a-memory-tight-ruby-container-can-hold-now-5djd) |
+| 🚀 | **music monday** | `music`, `necoz` | [Read →](https://dev.to/star123/music-monday-7be) |
+| 💡 | **The Third Cup: My Build Passed, My First Video Didn't** | `ai`, `programming`, `beginners` | [Read →](https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc) |
+| 🧠 | **Embeddings Explained: From LLM Internals to Vector Databases a...** | `ai`, `rag`, `machinelearning` | [Read →](https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b) |
+| 🌐 | **One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Fast...** | `gemma`, `vulkan`, `llm` | [Read →](https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7) |
 
 <blockquote>
 <p>💬 <em>"The best way to predict the future is to invent it."</em> — <strong>Alan Kay</strong></p>
@@ -69,7 +69,7 @@
 
 > **🧪 Did You Know?** The first computer programmer was Ada Lovelace, in the 1840s 👩‍💻
 
-<p align="center"><sub>⏰ Last updated: December 22, 2026 • 12:06 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 22, 2026 • 04:24 AM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
