@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2334</strong> of my coding journey</em>
+<em>🌙 Good Night! • Day <strong>2334</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
 | 🔥 | **I'm going on parental leave** | `devjournal`, `news`, `watercooler` | [Read →](https://dev.to/ben/im-going-on-parental-leave-41kg) |
-| ⚡ | **The worst advice juniors get is "just build something"** | `discuss`, `beginners`, `career` | [Read →](https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m) |
-| 🚀 | **12,000 Reactions to Deleting It: What Went Wrong With Anthropi...** | `ai`, `webdev`, `programming` | [Read →](https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h) |
-| 💡 | **music monday** | `music`, `necoz` | [Read →](https://dev.to/star123/music-monday-7be) |
-| 🧠 | **The Third Cup: My Build Passed, My First Video Didn't** | `ai`, `programming`, `beginners` | [Read →](https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc) |
-| 🌐 | **One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Fast...** | `gemma`, `vulkan`, `llm` | [Read →](https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7) |
+| ⚡ | **What's Your Chinese Zodiac Animal? Join The Third Cup's New Ye...** | `community`, `discuss`, `showdev` | [Read →](https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94) |
+| 🚀 | **The worst advice juniors get is "just build something"** | `discuss`, `beginners`, `career` | [Read →](https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m) |
+| 💡 | **Top 7 Featured DEV Posts of the Week** | `top7`, `discuss` | [Read →](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57) |
+| 🧠 | **DEVengers Weekly #2 - 6 Top 7 Wins, Early Access Pro Org & 200...** | `devengers`, `opensource`, `discuss` | [Read →](https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1) |
+| 🌐 | **Why Are We Rewriting Everything in Rust?** | `rust`, `development` | [Read →](https://dev.to/necoz/why-are-we-rewriting-everything-in-rust-2g72) |
 
 <blockquote>
-<p>💬 <em>"Make it work, make it right, make it fast."</em> — <strong>Kent Beck</strong></p>
+<p>💬 <em>"Before software can be reusable it first has to be usable."</em> — <strong>Ralph Johnson</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first computer programmer was Ada Lovelace, in the 1840s 👩‍💻
 
-<p align="center"><sub>⏰ Last updated: December 22, 2026 • 12:46 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 22, 2026 • 09:58 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
