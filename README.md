@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2339</strong> of my coding journey</em>
+<em>🌙 Good Night! • Day <strong>2339</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **I Built a Government Department for Doing Absolutely Nothing. ...** | `webdev`, `javascript`, `showdev` | [Read →](https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6) |
-| ⚡ | **Nobody Talks About How Lonely It Feels to Build Something From...** | `buildinpublic`, `sideprojects`, `startup` | [Read →](https://dev.to/thethirdcup/nobody-talks-about-how-lonely-it-feels-to-build-something-from-nothing-3kp5) |
-| 🚀 | **🛡️ Meet the Armoured Adventurers** | `community`, `showdev`, `beginners` | [Read →](https://dev.to/csm-armoured-adventures/meet-the-armoured-adventurers-5a4n) |
-| 💡 | **Designing a Streaming Folder Vault in Python: Key Commitment, ...** | `python`, `security`, `showdev` | [Read →](https://dev.to/akhourianmolkumar/designing-a-streaming-folder-vault-in-python-key-commitment-aad-and-afa1-4fij) |
-| 🧠 | **Build a Rust GPU Driver and Serve Gemma 4 on an RTX 3050, Step...** | `gemma`, `nvidia`, `rust` | [Read →](https://dev.to/gde/build-a-rust-gpu-driver-and-serve-gemma-4-on-an-rtx-3050-step-by-step-3nbh) |
-| 🌐 | **I counted every loading screen in a 2009 PS2 game: 124 loads i...** | `gamedev`, `python`, `ffmpeg` | [Read →](https://dev.to/kakeroth/i-counted-every-loading-screen-in-a-2009-ps2-game-124-loads-in-under-5-hours-dm0) |
+| 🔥 | **Portfolio Museum Night 🌙🏛️** | `portfolio`, `necoz`, `community` | [Read →](https://dev.to/necoz/portfolio-museum-night-4jhp) |
+| ⚡ | **🛡️ Meet the Armoured Adventurers** | `community`, `showdev`, `beginners` | [Read →](https://dev.to/csm-armoured-adventures/meet-the-armoured-adventurers-5a4n) |
+| 🚀 | **Build a Rust GPU Driver and Serve Gemma 4 on an RTX 3050, Step...** | `gemma`, `nvidia`, `rust` | [Read →](https://dev.to/gde/build-a-rust-gpu-driver-and-serve-gemma-4-on-an-rtx-3050-step-by-step-3nbh) |
+| 💡 | **Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sen...** | `devchallenge`, `sentrychallenge`, `ai` | [Read →](https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2) |
+| 🧠 | **Yes, December Has 32 Days. No, JavaScript Isn't Broken** | `javascript`, `typescript`, `webdev` | [Read →](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0) |
+| 🌐 | **My AI Wrote a Tutorial. I Trashed It and Started Over.** | `ai`, `tutorial`, `discuss` | [Read →](https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48) |
 
 <blockquote>
-<p>💬 <em>"Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."</em> — <strong>Dan Salomon</strong></p>
+<p>💬 <em>"The best way to predict the future is to invent it."</em> — <strong>Alan Kay</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first website ever made is still online: info.cern.ch 🌐
 
-<p align="center"><sub>⏰ Last updated: December 27, 2026 • 12:18 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 27, 2026 • 09:21 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
