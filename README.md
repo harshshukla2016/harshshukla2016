@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2341</strong> of my coding journey</em>
+<em>🌙 Good Night! • Day <strong>2341</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
-| 🔥 | **Trying to Get Hired While AI Writes the Code?** | `codenewbie`, `career`, `ai` | [Read →](https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7) |
-| ⚡ | **The Third Cup: Uneventful Days** | `discuss`, `career`, `testing` | [Read →](https://dev.to/thethirdcup/the-third-cup-uneventful-days-4fac) |
-| 🚀 | **DEV Gave Me a One Year Badge. I Made Some for You.** | `ai`, `community`, `discuss` | [Read →](https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7) |
-| 💡 | **Software Factories, Explained: From Hitachi in 1969 to Grok Bo...** | `ai`, `agents`, `softwareengineering` | [Read →](https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8) |
-| 🧠 | **Pip and the Two Truths: What an AI Agent Should Do When Its Me...** | `ai`, `agents`, `security` | [Read →](https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g) |
-| 🌐 | **Hand Out a Link, Approve Your Beta Testers Later** | `java`, `mobile`, `android` | [Read →](https://dev.to/codenameone/hand-out-a-link-approve-your-beta-testers-later-2m88) |
+| 🔥 | **DEV Gave Me a One Year Badge. I Made Some for You.** | `ai`, `community`, `discuss` | [Read →](https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7) |
+| ⚡ | **I Evolved Prompts on Google Cloud, and a Single Reflection Did...** | `ai`, `googlecloud`, `gemini` | [Read →](https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5) |
+| 🚀 | **An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Wit...** | `gemma`, `nvidia`, `rust` | [Read →](https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74) |
+| 💡 | **Pip and the Two Truths: What an AI Agent Should Do When Its Me...** | `ai`, `agents`, `security` | [Read →](https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g) |
+| 🧠 | **Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ...** | `a2ui`, `ai`, `react` | [Read →](https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l) |
+| 🌐 | **try/catch Not Catching Async Errors? You Hung Up Too Soon** | `javascript`, `node`, `webdev` | [Read →](https://dev.to/shubhradev/trycatch-not-catching-async-errors-you-hung-up-too-soon-2e0d) |
 
 <blockquote>
-<p>💬 <em>"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."</em> — <strong>Martin Fowler</strong></p>
+<p>💬 <em>"The only way to learn a new programming language is by writing programs in it."</em> — <strong>Dennis Ritchie</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** The first computer bug was an actual moth found in a Harvard Mark II computer in 1947 🪲
 
-<p align="center"><sub>⏰ Last updated: December 29, 2026 • 01:22 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: December 29, 2026 • 10:26 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
