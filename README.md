@@ -51,25 +51,25 @@
 
 <!-- TECH_NEWS_START -->
 <div align="center">
-<em>☀️ Good Afternoon! • Day <strong>2345</strong> of my coding journey</em>
+<em>🌙 Good Night! • Day <strong>2345</strong> of my coding journey</em>
 </div>
 
 | # | **Trending in Tech Today** | **Tags** | **Link** |
 |:---:|---|---|:---:|
 | 🔥 | **6 New Year's Resolutions for a Developer Who Can't Slow Down** | `devchallenge`, `newyearchallenge`, `discuss` | [Read →](https://dev.to/sylwia-lask/6-new-years-resolutions-for-a-developer-who-cant-slow-down-3g86) |
-| ⚡ | **Stale Feature Flags: Seven Tills Took 10% Off. One Took It Per...** | `discuss`, `testing`, `devops` | [Read →](https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf) |
-| 🚀 | **Ink & Diff: Your AI Moved the Code. Your Map Didn't.** | `ai`, `programming`, `webdev` | [Read →](https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f) |
-| 💡 | **A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed o...** | `gemma`, `googlecloud`, `rust` | [Read →](https://dev.to/gde/a-rust-gpu-driver-on-a-google-cloud-t4-gemma-4-at-the-speed-of-nvidias-own-2k50) |
-| 🧠 | **How to Read Python MLflow Expectations in TypeScript Without L...** | `typescript`, `python`, `mlflow` | [Read →](https://dev.to/gde/how-to-read-python-mlflow-expectations-in-typescript-without-losing-false-hhn) |
-| 🌐 | **Pip and the Lantern Workshop: A Storybook Guide to AI Agent Fa...** | `ai`, `agents`, `softwareengineering` | [Read →](https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl) |
+| ⚡ | **Install Jenkins on EC2 Amazon Linux 2023 with User Data** | `jenkins`, `aws`, `devops` | [Read →](https://dev.to/aws-builders/install-jenkins-on-ec2-amazon-linux-2023-with-user-data-4ie5) |
+| 🚀 | **My 2027 Goals: Better Side Projects, 10 Research Papers and So...** | `devchallenge`, `newyearchallenge`, `ai` | [Read →](https://dev.to/amananandrai/my-2027-goals-better-side-projects-10-research-papers-and-some-very-small-models-1nck) |
+| 💡 | **I audited DEV.to's Accessibility (And found a 240 HP Boss)** | `a11y`, `webdev`, `discuss` | [Read →](https://dev.to/startupcafe/i-audited-devtos-accessibility-and-found-a-240-hp-boss-3ljo) |
+| 🧠 | **I'm 53, I work all day, and my Bee projects don't have a finis...** | `devchallenge`, `newyearchallenge`, `opensource` | [Read →](https://dev.to/antonioprosperi2svg/im-53-i-work-all-day-and-my-bee-projects-dont-have-a-finish-line-1bcm) |
+| 🌐 | **Code or timeline? Two ways to time a title card** | `animation`, `tutorial`, `ai` | [Read →](https://dev.to/amananandrai/code-or-timeline-two-ways-to-time-a-title-card-51h0) |
 
 <blockquote>
-<p>💬 <em>"If debugging is the process of removing bugs, then programming must be the process of putting them in."</em> — <strong>Edsger Dijkstra</strong></p>
+<p>💬 <em>"Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code."</em> — <strong>Dan Salomon</strong></p>
 </blockquote>
 
 > **🧪 Did You Know?** React.js was first deployed on Facebook's news feed in 2011 ⚛️
 
-<p align="center"><sub>⏰ Last updated: January 02, 2027 • 12:57 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
+<p align="center"><sub>⏰ Last updated: January 02, 2027 • 09:28 PM IST • Auto-updated 3x daily via GitHub Actions</sub></p>
 <!-- TECH_NEWS_END -->
 
 ---
